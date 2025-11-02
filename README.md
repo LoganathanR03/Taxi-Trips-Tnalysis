@@ -53,5 +53,5 @@ This project explores a real-world taxi trips dataset to uncover patterns in urb
 
 Feel free to connect or reach out if you're working on urban mobility, data visualization, or Python analytics!
 
-**LinkedIn:** [[linkedin.com/in/loganathanr1210](https://www.linkedin.com/in/loganathanr1210)](#)  
-**GitHub:** [[github.com/LoganathanR03](https://github.com/LoganathanR03/)](#)
+**LinkedIn:** [[loganathanr1210](https://www.linkedin.com/in/loganathanr1210)]  
+**GitHub:** [[LoganathanR03](https://github.com/LoganathanR03/)]
